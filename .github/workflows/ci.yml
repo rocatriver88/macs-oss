@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  ci-required:
+    name: ci-required
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run repository guards
+        run: python scripts/ci/run_guards.py
+
+      - name: Run guard unit tests
+        run: python -m unittest discover -s scripts/ci/tests -v
+
+      - name: Run collab unit tests
+        run: python -m unittest discover -s tools/collab/tests -v
+
+      - name: Run Antigravity relay sidecar tests
+        run: node --test tools/collab/antigravity-sidecar/sidecars/collab_relay/relay.test.mjs

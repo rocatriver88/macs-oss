@@ -1,0 +1,178 @@
+{
+  "pre_s1_before": {
+    "source_commit": "before",
+    "first_mate_snapshot": {
+      "on_duty": "local_aaaaaaaa-1111-1111-1111-111111111111",
+      "on_duty_label": "test-host-claude",
+      "backups": [
+        {
+          "endpoint": "test-host-claude",
+          "session_id": "local_aaaaaaaa-1111-1111-1111-111111111111",
+          "delivery": "claude_waiter"
+        },
+        {
+          "endpoint": "test-host-agy",
+          "session_id": "aaaaaaaa-2222-2222-2222-222222222222",
+          "delivery": "antigravity_relay"
+        },
+        {
+          "endpoint": "test-host-codex",
+          "session_id": "aaaaaaaa-3333-3333-3333-333333333333",
+          "delivery": "codex_queue"
+        }
+      ],
+      "issues": {
+        "200": {
+          "comments": {
+            "900": [
+              "2026-11-30T01:00:00Z",
+              true,
+              null
+            ],
+            "901": [
+              "2026-11-30T01:00:00Z",
+              true,
+              "进行中",
+              true
+            ],
+            "910": [
+              "2026-11-30T01:05:00Z",
+              true,
+              null,
+              false
+            ]
+          },
+          "last_comment_at": "2026-11-30T01:05:00Z",
+          "running_session": "eng-session-1",
+          "endpoint": "test-host-antigravity",
+          "binding_comment": "901",
+          "bound": {
+            "test-host-antigravity": "901"
+          }
+        },
+        "10": {
+          "comments": {},
+          "last_comment_at": "",
+          "running_session": null
+        }
+      }
+    },
+    "managers_snapshot": {
+      "antigravity": {
+        "format": 2,
+        "issues": {
+          "200": {
+            "triggers": {},
+            "others": {},
+            "replies": {
+              "910": "2026-11-30T01:05:00Z"
+            },
+            "info": {
+              "version": "v1",
+              "status": "进行中",
+              "session": "eng-session-1",
+              "record": []
+            },
+            "running_session": "eng-session-1",
+            "last_comment_at": "2026-11-30T01:05:00Z",
+            "endpoint": "test-host-antigravity",
+            "binding_comment": "901"
+          }
+        },
+        "duty_comments": {},
+        "left": {},
+        "duty_texts": {}
+      }
+    },
+    "empty_on_duty_raises_value_error": true,
+    "relay_pid_inbox_rel": "antigravity"
+  },
+  "post_s1_after": {
+    "source_commit": "after",
+    "first_mate_snapshot": {
+      "on_duty": "local_aaaaaaaa-1111-1111-1111-111111111111",
+      "on_duty_label": "test-host-claude",
+      "backups": [
+        {
+          "endpoint": "test-host-claude",
+          "session_id": "local_aaaaaaaa-1111-1111-1111-111111111111",
+          "delivery": "claude_waiter"
+        },
+        {
+          "endpoint": "test-host-agy",
+          "session_id": "aaaaaaaa-2222-2222-2222-222222222222",
+          "delivery": "antigravity_relay"
+        },
+        {
+          "endpoint": "test-host-codex",
+          "session_id": "aaaaaaaa-3333-3333-3333-333333333333",
+          "delivery": "codex_queue"
+        }
+      ],
+      "issues": {
+        "200": {
+          "comments": {
+            "900": [
+              "2026-11-30T01:00:00Z",
+              true,
+              null
+            ],
+            "901": [
+              "2026-11-30T01:00:00Z",
+              true,
+              "进行中",
+              true
+            ],
+            "910": [
+              "2026-11-30T01:05:00Z",
+              true,
+              null,
+              false
+            ]
+          },
+          "last_comment_at": "2026-11-30T01:05:00Z",
+          "running_session": "eng-session-1",
+          "endpoint": "test-host-antigravity",
+          "binding_comment": "901",
+          "bound": {
+            "test-host-antigravity": "901"
+          }
+        },
+        "10": {
+          "comments": {},
+          "last_comment_at": "",
+          "running_session": null
+        }
+      }
+    },
+    "managers_snapshot": {
+      "antigravity": {
+        "format": 2,
+        "issues": {
+          "200": {
+            "triggers": {},
+            "others": {},
+            "replies": {
+              "910": "2026-11-30T01:05:00Z"
+            },
+            "info": {
+              "version": "v1",
+              "status": "进行中",
+              "session": "eng-session-1",
+              "record": []
+            },
+            "running_session": "eng-session-1",
+            "last_comment_at": "2026-11-30T01:05:00Z",
+            "endpoint": "test-host-antigravity",
+            "binding_comment": "901"
+          }
+        },
+        "duty_comments": {},
+        "left": {},
+        "duty_texts": {}
+      }
+    },
+    "empty_on_duty_raises_value_error": true,
+    "relay_pid_inbox_rel": "antigravity"
+  }
+}

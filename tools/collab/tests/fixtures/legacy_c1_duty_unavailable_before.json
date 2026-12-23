@@ -1,0 +1,36 @@
+{
+  "source_commit": "before",
+  "notice": "GitHub 有更新（本机只读监听，批次 <BATCH>，新加坡时间）：\n#1364  2026-11-30 09:05:00 新单（派单 v1，没有本执行端的绑定）｜派单 v1｜未绑定｜组长记录：无\n请按 #1339 与 rule/roles/dispatcher.md 处理一次：例行情况照本通知做，信息对不上或标了异常时再只读 GitHub。\n",
+  "antigravity_baseline": {
+    "duty_comments": {},
+    "duty_texts": {},
+    "format": 2,
+    "issues": {},
+    "left": {}
+  },
+  "antigravity_pending_snapshot": {
+    "duty_comments": {},
+    "format": 2,
+    "issues": {
+      "1364": {
+        "info": {
+          "record": [],
+          "session": null,
+          "status": null,
+          "version": "v1"
+        },
+        "last_comment_at": "2026-11-30T01:05:00Z",
+        "others": {},
+        "replies": {},
+        "running_session": null,
+        "triggers": {
+          "unbound:v1": [
+            "2026-11-30T01:05:00Z",
+            "新单（派单 v1，没有本执行端的绑定）"
+          ]
+        }
+      }
+    },
+    "left": {}
+  }
+}

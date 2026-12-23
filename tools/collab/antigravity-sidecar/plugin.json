@@ -1,0 +1,5 @@
+{
+  "name": "macs-relay",
+  "displayName": "MACS relay",
+  "description": "Background sidecar that relays GitHub watcher notice files to the Antigravity dispatcher and on-duty first-mate conversations."
+}

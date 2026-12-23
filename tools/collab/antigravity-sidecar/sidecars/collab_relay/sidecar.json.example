@@ -1,0 +1,12 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "env": {
+    "MACS_RELAY_CONFIG": "C:\\Users\\<user>\\MACS\\config.json",
+    "ANTIGRAVITY_AGENTAPI_EXE": "C:\\Users\\<user>\\AppData\\Local\\Programs\\antigravity\\resources\\bin\\language_server.exe"
+  },
+  "restart_policy": "always",
+  "display_name": "MACS relay",
+  "description": "Relays notice files from MACS to the Antigravity dispatcher and on-duty first-mate conversations.",
+  "has_web_ui": false
+}

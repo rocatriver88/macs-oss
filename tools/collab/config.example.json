@@ -1,0 +1,52 @@
+{
+  "data_dir": "%USERPROFILE%\\MACS",
+  "host_name": "your-computer-name",
+  "gh_path": "",
+  "projects": [
+    {
+      "name": "my-project",
+      "repository": "owner/repository",
+      "duty_issue": 1,
+      "managed_label": "collab",
+      "first_mate": {
+        "enabled": true
+      },
+      "routes": {
+        "antigravity": {
+          "endpoint": "your-computer-antigravity",
+          "delivery": "antigravity_relay",
+          "session_id": "00000000-0000-0000-0000-000000000000"
+        },
+        "codex": {
+          "enabled": false,
+          "endpoint": "your-computer-codex",
+          "delivery": "codex_queue",
+          "session_id": "00000000-0000-0000-0000-000000000000"
+        },
+        "claude": {
+          "enabled": false,
+          "endpoint": "your-computer-claude",
+          "delivery": "claude_waiter"
+        },
+        "deepseek": {
+          "enabled": false,
+          "endpoint": "your-computer-deepseek",
+          "delivery": "file_waiter",
+          "software": "DeepSeek"
+        },
+        "qoder": {
+          "enabled": false,
+          "endpoint": "your-computer-qoder",
+          "delivery": "file_waiter",
+          "software": "Qoder"
+        },
+        "qodercn": {
+          "enabled": false,
+          "endpoint": "your-computer-qodercn",
+          "delivery": "file_waiter",
+          "software": "QoderCN"
+        }
+      }
+    }
+  ]
+}
